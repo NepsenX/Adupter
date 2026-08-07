@@ -22,7 +22,7 @@
 [![Cloud Gaming](https://img.shields.io/badge/Cloud%20Gaming-cg--nepsenx.pages.dev-0d6efd?style=flat-square&logo=google-chrome&logoColor=white)](https://cg-nepsenx.pages.dev)
 ![YouTube](https://img.shields.io/badge/YouTube-@NepsenX-ff0000?logo=youtube&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Enterprise%20Ready-success)
-  
+
 </div>
 
 
